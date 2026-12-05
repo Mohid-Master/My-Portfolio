@@ -33,13 +33,13 @@
     <style>
         /* === GLOBAL STYLES & VARIABLES === */
         :root {
-            --primary-color: #007bff; /* Main brand color - vibrant blue */
+            --primary-color: #136ecf; /* Main brand color - vibrant blue */
             --secondary-color: #6c757d; /* Muted gray for secondary text */
-            --accent-color: #ffc107;  /* Bright yellow for accents, CTAs */
-            --light-bg: #f8f9fa; /* Very light gray for alternate sections */
+            --accent-color: #e0b42f;  /* Bright yellow for accents, CTAs */
+            --light-bg: #d5dbe0; /* Very light gray for alternate sections */
             --dark-bg: #2c3e50; /* Dark blue/gray for footer and contrasts */
             --text-color: #343a40; /* Main text color */
-            --light-text: #ecf0f1; /* Text on dark backgrounds */
+            --light-text: #b9d6dd; /* Text on dark backgrounds */
             --nav-height: 70px;
             --font-primary: 'Poppins', sans-serif;
             --font-headings: 'Roboto Slab', serif; /* A nice slab serif for headings */
@@ -79,7 +79,7 @@
         p { margin-bottom: 1.25rem; font-size: 1.05rem; }
         a { text-decoration: none; color: var(--primary-color); transition: color var(--transition-speed) ease; }
         a:hover { color: #0056b3; } /* Darken primary on hover */
-        img { max-width: 100%; height: auto; display: block; border-radius: var(--border-radius); }
+        img { max-width: 100%;  display: block; border-radius: var(--border-radius); }
         ul { list-style: none; }
 
         .cta-button {
@@ -170,15 +170,17 @@
         .menu-icon i { font-size: 1.5rem; transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out; }
 
         /* === HERO SECTION === */
-        .hero-section { min-height: calc(100vh - var(--nav-height)); display: flex; align-items: center; justify-content: center; padding: 4rem 20px; background: linear-gradient(135deg, #e0f2fe 0%, #cce7ff 100%); position: relative; overflow: hidden; }
+        .hero-section { min-height: calc(100vh - var(--nav-height)); display: flex; align-items: center; justify-content: center; padding: 4rem 20px;
+            background: linear-gradient(135deg, #17a2ff 0%, #00498a 100%);
+              position: relative; overflow: hidden; }
         .hero-content { display: flex; align-items: center; justify-content: space-between; gap: 3rem; max-width: 1140px; width: 100%; }
         .hero-text { flex: 1; max-width: 600px; animation: slideInFromLeft 0.8s 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; opacity: 0; }
-        .hero-text h1 { margin-bottom: 0.75rem; }
-        .hero-text .tagline { font-size: clamp(1.2rem, 2.5vw, 1.6rem); color: var(--secondary-color); font-weight: 400; margin-bottom: 1.75rem; }
-        .hero-text .tagline .highlight { color: var(--primary-color); font-weight: 700; }
-        .hero-text p:not(.tagline) { font-size: 1.15rem; margin-bottom: 2.5rem; color: #555; }
+        .hero-text h1 { margin-bottom: 0.75rem; color: #000;}
+        .hero-text .tagline { font-size: clamp(1.2rem, 2.5vw, 1.6rem); color: var(--light-bg); font-weight: 400; margin-bottom: 1.75rem; }
+        .hero-text .tagline .highlight { color: var(--accent-color); font-weight: 700; }
+        .hero-text p:not(.tagline) { font-size: 1.15rem; margin-bottom: 2.5rem; color: #d4d4d4; }
         .hero-image-container { flex-shrink: 0; position: relative; animation: fadeInScaleUp 1s 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; opacity: 0; transform: scale(0.9); }
-        .hero-image { width: 320px; height: 320px; object-fit: cover; object-position: top; border-radius: 50%; border: 8px solid #fff; box-shadow: 0 15px 35px rgba(0, 123, 255, 0.2), 0 0 0 15px rgba(255, 255, 255, 0.3); }
+        .hero-image { width: 450px; height: 480px; object-fit: cover; object-position: top; border-radius: 50px; border: 8px solid #fff; box-shadow: 0 15px 35px rgba(0, 123, 255, 0.2), 0 0 0 15px rgba(255, 255, 255, 0.3); }
         @keyframes slideInFromLeft { 0% { transform: translateX(-100px); opacity: 0; } 100% { transform: translateX(0); opacity: 1; } }
         @keyframes fadeInScaleUp { 0% { opacity: 0; transform: scale(0.8) rotate(-5deg); } 100% { opacity: 1; transform: scale(1) rotate(0deg); } }
 
@@ -637,7 +639,7 @@ body.theme-neon .whatsapp-button:hover {
     <header class="site-header">
         <nav class="navbar">
             <div class="nav-logo">
-                <a href="#home">Mohid.Dev</a>
+                <a href="#home"><img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446252/logo_cphr4c.png" alt="logo"  height="120px" /></a>
             </div>
             <ul class="nav-links" id="nav-links-list">
                 <li><a href="#home" class="active">Home</a></li>
@@ -665,7 +667,7 @@ body.theme-neon .whatsapp-button:hover {
                     <a href="#projects" class="cta-button">View My Work</a>
                 </div>
                 <div class="hero-image-container">
-                    <img src="logo.png" alt="Mohid - Professional Developer" class="hero-image" loading="eager">
+                    <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796393392/DP_jw1t0m.jpg" alt="Mohid - Professional Developer" class="hero-image" loading="eager">
                 </div>
             </div>
         </section>
@@ -782,7 +784,7 @@ body.theme-neon .whatsapp-button:hover {
                 <h2>About Me</h2>
                 <div class="about-content">
                     <div class="about-image">
-                         <img src="pic.png" alt="Mohid - About Me Image" loading="lazy">
+                         <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796393392/DP_jw1t0m.jpg" alt="Mohid - About Me Image" loading="lazy">
                     </div>
                     <div class="about-text">
                         <p>Hello there! I'm Mohid, a web developer with a strong enthusiasm for building intuitive, dynamic, and visually appealing digital solutions. My journey into the world of programming began with a fascination for how websites work from html to deep logic js & py codes, which quickly evolved into a deep-seated passion for coding and design.</p>
@@ -816,7 +818,7 @@ body.theme-neon .whatsapp-button:hover {
                     <div class="carousel-wrapper">
                             <div class="carousel-slide">
                             <div class="project-card" style="max-width: 360px;">
-                                <img src="mds.png" alt="MDS QuicklyYours" loading="lazy"> <!-- Added your image -->
+                                <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446252/independence_yldedr.png" alt="MDS QuicklyYours" loading="lazy"> <!-- Added your image -->
                                 <div class="project-info">
                                     <h3>MDS QuicklyYours</h3>
                                     <p>A dynamic e-commerce or service platform concept named "QuicklyYours," focusing on user-friendly browsing, product display, and a streamlined interaction flow. My call project.</p>
@@ -827,7 +829,7 @@ body.theme-neon .whatsapp-button:hover {
                         </div>
                         <!-- <div class="carousel-slide">
                             <div class="project-card">
-                                <img src="pluton.png" alt="Plutons Theme Clone" loading="lazy">
+                                <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446252/pluton_xd56zt.png" alt="Plutons Theme Clone" loading="lazy">
                                 <div class="project-info">
                                     <h3>Plutons Theme Clone</h3>
                                     <p>A meticulous recreation of the popular 'Pluton' one-page agency theme, focusing on pixel-perfect design, smooth parallax scrolling, and responsive adaptability. Built with HTML, CSS, and JavaScript.</p>
@@ -838,7 +840,7 @@ body.theme-neon .whatsapp-button:hover {
                         </div> -->
                         <div class="carousel-slide">
                              <div class="project-card" style="max-width: 350px;">
-                                <img src="cctv.png" alt="CCTV News Website Clone" loading="lazy">
+                                <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446252/cctv_lfkbaw.png" alt="CCTV News Website Clone" loading="lazy">
                                 <div class="project-info">
                                     <h3>CCTV News Clone</h3>
                                     <p>A dynamic clone inspired by a major news broadcaster's website, emphasizing content layout, navigation, and information hierarchy. This project showcases skills in structuring complex UIs.</p>
@@ -849,7 +851,7 @@ body.theme-neon .whatsapp-button:hover {
                         </div>
                         <div class="carousel-slide">
                             <div class="project-card">
-                                <img src="independence.png" alt="Independence Day Project" loading="lazy">
+                                <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446252/independence_yldedr.png" alt="Independence Day Project" loading="lazy">
                                 <div class="project-info">
                                     <h3>Independence Day Celebration</h3>
                                     <p>A vibrant and festive single-page application built to celebrate Independence Day, featuring thematic visuals, animations, and interactive elements. A fun project exploring creative front-end design.</p>
@@ -861,7 +863,7 @@ body.theme-neon .whatsapp-button:hover {
                     
                          <div class="carousel-slide">
                             <div class="project-card">
-                                <img src="weather.png" alt="Weather Application" loading="lazy"> <!-- Added your image -->
+                                <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446251/weather_r7fomv.png" alt="Weather Application" loading="lazy"> <!-- Added your image -->
                                 <div class="project-info">
                                     <h3>🌤️ AuraWeather - Your All-in-One Weather & Info Hub</h3>
                                     <p>AuraWeather is a beautifully designed, feature-rich weather dashboard that provides not just real-time weather information, but also a suite of helpful daily tools.</p>
@@ -888,7 +890,7 @@ body.theme-neon .whatsapp-button:hover {
                 <div class="games-grid">
                     <div class="game-card">
                         <div class="game-card-image-container">
-                            <img src="pattern.png" alt="Pattern Puzzle AI Screenshot" loading="lazy">
+                            <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446408/pattern_h9dxko.png" alt="Pattern Puzzle AI Screenshot" loading="lazy">
                             <div class="game-card-overlay">
                                 <button class="play-game-button" data-game-url="https://patternpuzzlegamebymohid.netlify.app/" data-game-type="iframe">
                                     <i class="fas fa-puzzle-piece"></i> Play Puzzle
@@ -903,7 +905,7 @@ body.theme-neon .whatsapp-button:hover {
                     </div>
                     <div class="game-card">
                         <div class="game-card-image-container">
-                            <img src="serenity.png" alt="serenity key" loading="lazy"> <!-- Added your image -->
+                            <img src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446251/serenity_f7nyor.png" alt="serenity key" loading="lazy"> <!-- Added your image -->
                             <div class="game-card-overlay">
                                 <button class="play-game-button" data-game-url="https://serenity-keys.netlify.app/" data-game-type="iframe">
                                      <i class="fas fa-rocket"></i>Launch Demo

@@ -4,6 +4,7 @@ import Hero from './assets/Components/Hero.jsx';
 const App = () => {
   return (
     <div>
+      
       <Header />
       <main>
         <Hero />

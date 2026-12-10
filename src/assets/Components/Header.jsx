@@ -7,9 +7,9 @@ const Header = () => {
         <div className="nav-logo">
           <a href="#home">
             <img
-              src="https://res.cloudinary.com/dsiktr6hj/image/upload/v1796446252/logo_cphr4c.png"
+              src="/polotno-2.svg"
               alt="logo"
-              height="120px"
+              height="60px"
             />
           </a>
         </div>

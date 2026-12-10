@@ -113,11 +113,11 @@ code {
   z-index: 1000;
   border-radius: 50px;
   width: 80%;
-  margin: 10px 10%;
+  margin: 10px 10% -40px;
   height: var(--nav-height);
   /* opacity: .8; */
   /* background: linear-gradient(45deg, #e8fffad9, #6efff860); */
-  background: #ffffff6b;
+  background: #ffffffe5;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }
